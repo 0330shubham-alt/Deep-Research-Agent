@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Build outputs
+dist/
+frontend/dist/
+
+# Local data & archives
+users.json
+backend/users.json
+*.zip
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
